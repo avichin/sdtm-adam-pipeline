@@ -1,0 +1,6 @@
+data/raw/*.csv
+data/output/*.csv
+data/cdisc_pilot/*
+__pycache__/
+*.pyc
+.pytest_cache/
