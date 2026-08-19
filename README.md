@@ -3,12 +3,12 @@
 Transforms raw/EDC-style trial data into CDISC-standard SDTM (tabulation)
 and ADaM (analysis-ready) datasets, with validation checks and
 auto-generated summary tables (Table 1, AE summary). Modeled on the
-publicly available **CDISC Pilot Project** dataset, which ships with both
+publicly available CDISC Pilot Project dataset, which ships with both
 raw-like source data and the "answer key" SDTM/ADaM output, so pipeline
 correctness can be validated against a known target rather than just
 eyeballed.
 
-## SDTM vs. ADaM (get this distinction right — it's the most common tell)
+## SDTM vs. ADaM 
 
 - **SDTM** (Study Data Tabulation Model): standardized *tabulation* of
   collected data, close to source, organized by domain (DM = demographics,
@@ -65,14 +65,14 @@ pip install -r requirements.txt
 python -m src.pipeline --input data/raw --output data/output
 ```
 
-## What to fill in / extend
+<!-- ## What to fill in / extend
 
 - [ ] Wire in the real CDISC Pilot raw data and confirm column names in each `*_domain.py` mapping match.
 - [ ] Extend controlled terminology validation beyond the placeholder lists in `validation/sdtm_checks.py` (real CT comes from the CDISC NCI CT packages).
 - [ ] Add a define.xml-style metadata generator if you want to go further toward a real submission package.
-- [ ] Add more ADaM datasets (ADVS for vital signs analysis, ADLB for labs).
+- [ ] Add more ADaM datasets (ADVS for vital signs analysis, ADLB for labs). -->
 
-## Known limitations (be upfront about these)
+## Known limitations 
 
 - Controlled terminology checks here are simplified placeholder lists, not
   the full NCI CT package — real submissions validate against the actual
